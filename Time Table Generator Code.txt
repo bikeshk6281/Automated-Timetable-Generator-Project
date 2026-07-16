@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Automated Time Table Generator</title>
+    <style type="text/css">
+    *{padding:0; margin:0; box-sizing:border-box;}
+    header{
+        width: 100%;
+        height:100vh;
+        background:url(Project\ Bg\ Image.png);
+        background: linear-gradient(rgba(125, 192, 255, 0.8), rgba(95, 95, 95, 0.2)), url(Project\ Bg\ Image.png);
+        background-size:cover;
+
+            }
+    nav{
+        width: 100%;
+        height: 100px;
+        color:black;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;    
+        }
+    .logo{
+        display: flex;
+        
+    }
+    .Menu a{
+        text-decoration: none;
+        color:black;
+        padding: 10px 20px ;
+        font-size: 20px;
+        position: relative;
+    }
+    .Menu a:before{
+        content: '';
+        position: absolute;
+        top:0;
+        left:0;
+        width: 0%;
+        height: 100%;
+        border-bottom: 2px solid rgb(252, 251, 251);
+        transition: 0.4s linear;
+    }
+    .Menu a:hover:before{
+        width: 90%;
+    }
+    
+    .register a{
+        text-decoration: none;
+        color:black;
+        padding: 5px 10px 5px 10px;
+        font-size: 20px;
+        background-color: rgb(251, 213, 213);
+        border-radius: 8px;
+    }
+    .register a:hover{
+        background-color: rgb(96, 248, 233);
+        color: black;
+        transition: 0.4s linear;
+    }
+    .headertxt{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        font-size: 20px;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        color: rgb(109, 108, 108); 
+        transition:0.4s ;
+    }
+    
+    .headertxt button:hover{
+        background-color: rgb(118, 248, 192);
+        color: black;
+        transition: 0.4s linear;
+    }
+    .headertxt:hover{
+        color: rgb(0, 0, 0);
+        transition: 0.4s linear;
+    }
+</style>
+
+</head>
+<body>
+<header>
+    <nav>
+    <div class="logo">
+        <img src="logo.png"alt="Logo" style="height: 120px; width: 120px;">
+        <h1 style="padding-top: 38px;padding-left: 0px; font-size:2em;">Generator</h1>
+    </div>
+    <div class="Menu">
+        <a href="#">Home</a>
+        <a href="file:///C:/Users/dell/OneDrive/Desktop/DSA%20Project%20Code/File/about.html">About</a>
+        <a href="file:///C:/Users/dell/OneDrive/Desktop/DSA%20Project%20Code/Ct/contact.html">Contact</a>
+        <a href="file:///C:/Users/dell/OneDrive/Desktop/DSA%20Project%20Code/File2/help.html">Help</a>
+        <a href="file:///C:/Users/dell/OneDrive/Desktop/DSA%20Project%20Code/Log/login.html">Login</a>
+    </div>
+    <div class="register">
+        <a href="#">Register</a>
+    </div>
+</nav>
+<section class="headertxt">
+    <span>Welcome to the Automated Time Table Generator</span>
+    <h2 style="font-size:45px ; color: black;">Effortlessly Create Your Class Schedules</h2>
+    <p>Generate your class timetable in seconds with our easy-to-use tool. Just input your class details, and let us handle the rest!</p>
+   <button 
+    style="padding: 5px 10px; font-size: 18px; margin-top: 15px; border-radius: 8px;" 
+    onclick="window.location.href='file:///C:/Users/dell/OneDrive/Desktop/DSA%20Project%20Code/new/index.html'">
+    Get Started
+</button></section>
+</header>
+</body>
+</html>
